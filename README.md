@@ -1,2 +1,2 @@
 this tool for pc (computer) (windows)
-repo 
+repo:https://github.com/fsocietynambiya/multi-tool-nambiya.git
